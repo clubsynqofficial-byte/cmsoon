@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClubSynQ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-maroon: #4a0404;
+            --brand-cream: #fbfaf8;
+        }
+        body { 
+            font-family: 'DM Sans', sans-serif; 
+            background-color: var(--brand-cream);
+            color: #1a1a1a;
+            letter-spacing: -0.01em;
+        }
+        .serif { font-family: 'Fraunces', serif; }
+        
+        .feature-item {
+            border-bottom: 1px solid #e5e1da;
+            transition: all 0.4s ease;
+        }
+        .feature-item:hover {
+            padding-left: 1rem;
+            border-bottom-color: var(--brand-maroon);
+        }
+        .maroon-btn {
+            background-color: var(--brand-maroon);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .maroon-btn:hover {
+            background-color: #2e0202;
+            transform: translateY(-2px);
+        }
+        .input-focus:focus {
+            border-bottom-color: var(--brand-maroon);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Subtle Navigation -->
+    <nav class="max-w-7xl mx-auto px-6 py-10 flex justify-between items-center">
+        <span class="serif text-2xl font-medium tracking-tight text-[#4a0404]">ClubSynQ</span>
+        <span class="text-[10px] tracking-[0.2em] font-medium uppercase text-stone-400"></span>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 pt-10 pb-24">
+        
+        <!-- Left: Hero Copy -->
+        <div class="lg:col-span-7 space-y-12">
+            <div class="space-y-6">
+                <h2 class="serif text-6xl md:text-8xl leading-[0.95] tracking-tighter">
+                    Syncing <br/> 
+                    <span class="italic text-[#4a0404]">human</span> capital.
+                </h2>
+                <p class="text-xl text-stone-500 max-w-lg leading-relaxed">
+                    A private ecosystem designed for those who build, lead, and contribute. We bridge the gap between individual talent and collective success.
+                </p>
+            </div>
+
+            <!-- Enhanced Email Form -->
+            <div class="max-w-md pt-6">
+                <form action="https://formspree.io/f/your_formspree_id" method="POST" class="space-y-6">
+                    <div class="relative group">
+                        <input 
+                            type="email" 
+                            name="email"
+                            placeholder="your@email.com" 
+                            class="w-full bg-transparent border-b border-stone-300 py-4 outline-none input-focus transition-all text-lg placeholder:text-stone-300"
+                            required
+                        >
+                        <input type="hidden" name="_to" value="support@clubsynq.org">
+                    </div>
+                    <button type="submit" class="maroon-btn text-white w-full sm:w-auto px-12 py-4 rounded-full font-medium shadow-xl shadow-red-900/10">
+                        Request Invitation
+                    </button>
+                    <p class="text-xs text-stone-400 italic"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right: Features Column -->
+        <div class="lg:col-span-5 lg:pt-24">
+            <div class="space-y-0">
+                <div class="feature-item py-8 group">
+                    <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest block mb-2">Platform</span>
+                    <h3 class="serif text-2xl group-hover:text-[#4a0404]">Club Discovery</h3>
+                    <p class="text-stone-500 mt-2 text-sm">Vetted access to global professional and social collectives.</p>
+                </div>
+
+                <div class="feature-item py-8 group">
+                    <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest block mb-2">Network</span>
+                    <h3 class="serif text-2xl group-hover:text-[#4a0404]">Co-Founder Match</h3>
+                    <p class="text-stone-500 mt-2 text-sm">Algorithmic pairing based on values, grit, and complementary skillsets.</p>
+                </div>
+
+                <div class="feature-item py-8 group">
+                    <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest block mb-2">Market</span>
+                    <h3 class="serif text-2xl group-hover:text-[#4a0404]">Skill Souq</h3>
+                    <p class="text-stone-500 mt-2 text-sm">A decentralized bazaar for trading high-value expertise and equity.</p>
+                </div>
+
+                <div class="feature-item py-8 group">
+                    <span class="text-[10px] font-bold text-stone-400 uppercase tracking-widest block mb-2">Incentive</span>
+                    <h3 class="serif text-2xl group-hover:text-[#4a0404]">Reward System</h3>
+                    <p class="text-stone-500 mt-2 text-sm">Proof-of-Value mechanics that turn community effort into status and perks.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-7xl mx-auto px-6 py-12 flex justify-between items-center border-t border-stone-200">
+        <p class="text-[10px] text-stone-400 uppercase tracking-widest"></p>
+        <div class="flex gap-6 text-[10px] text-stone-400 uppercase tracking-widest font-bold">
+            <a href="#" class="hover:text-[#4a0404]"></a>
+            <a href="#" class="hover:text-[#4a0404]"></a>
+        </div>
+    </footer>
+
+</body>
+</html>
